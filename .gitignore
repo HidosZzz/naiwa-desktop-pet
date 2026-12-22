@@ -1,0 +1,11 @@
+*.exe
+*.pdb
+*.zip
+/assets/
+/preview.png
+/audit/
+/bin/
+/obj/
+/settings.ini
+/runtime-status.txt
+/error.log
